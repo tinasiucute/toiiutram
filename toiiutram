@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tôi iu Trâm</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: white;
+            font-size: 64px;
+            text-shadow: 3px 3px 8px #ff4d6d;
+        }
+    </style>
+</head>
+<body>
+    <h1>💗 tôi iu trâm 💗</h1>
+</body>
+</html>
